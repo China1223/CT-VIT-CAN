@@ -8,6 +8,3 @@ out*/
 out/
 .idea/
 .github/
-Data/test/
-Data/train/
-Data/val/
