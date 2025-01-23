@@ -1,0 +1,39 @@
+{
+    "0": {
+        "id": 0,
+        "right": true,
+        "disease_name": "New crown Pneumonia",
+        "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+        "result_path": "Uploads/0-1.pngresult.jpg"
+    },
+    "1": {
+        "id": 1,
+        "right": true,
+        "disease_name": "Non-small cell lung cancer",
+        "advice_article": "Early detection and personalized treatment plans are crucial for Non-small cell lung cancer. Consult with a specialist for options including surgery, chemotherapy, radiation, or targeted therapy."
+    },
+    "2": {
+        "id": 2,
+        "right": true,
+        "disease_name": "normal",
+        "advice_article": "Maintain a healthy lifestyle by eating a balanced diet, engaging in regular physical activity, getting adequate sleep, and managing stress. Regular health check-ups are also recommended."
+    },
+    "3": {
+        "id": 3,
+        "right": true,
+        "disease_name": "Squamous cell carcinoma of lung",
+        "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan."
+    },
+    "4": {
+        "id": 4,
+        "right": true,
+        "disease_name": "Common pneumonia",
+        "advice_article": "Prompt medical attention is important for Common pneumonia. Antibiotics may be prescribed, and rest and hydration are crucial for recovery."
+    },
+    "5": {
+        "id": 5,
+        "right": true,
+        "disease_name": "LSCC",
+        "advice_article": "LSCC, often referring to Lung Squamous Cell Carcinoma, requires individualized treatment. Early stages may be treated with surgery, while advanced cases may necessitate chemotherapy, radiation, or immunotherapy."
+    }
+}

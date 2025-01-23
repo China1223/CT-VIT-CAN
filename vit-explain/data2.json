@@ -1,0 +1,79 @@
+{
+    "total": 0,
+    "statistics": [
+        {
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 1,
+            "disease_name": "Non-small cell lung cancer",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 2,
+            "disease_name": "normal",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 3,
+            "disease_name": "Squamous cell carinoma of lung",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 4,
+            "disease_name": "Common pneumonia",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 5,
+            "disease_name": "LSCC",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        }
+    ],
+    "data_list": {
+        "0": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "image_path": "static/Uploads/1720689761.64022353-1.png",
+            "result_path": "static/Uploads/1720689761.64022353-1.pngresult.jpg",
+            "right": true,
+            "doctor": "ai doctor",
+            "status": "published",
+            "id": 0,
+            "display_time": "2024-07-11 17:22:44"
+        },
+        "0": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "image_path": "static/Uploads/1720689976.76403383-1.png",
+            "result_path": "static/Uploads/1720689976.76403383-1.pngresult.jpg",
+            "right": true,
+            "doctor": "ai doctor",
+            "status": "published",
+            "id": 0,
+            "display_time": "2024-07-11 17:29:30"
+        }
+    }
+}

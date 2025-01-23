@@ -1,0 +1,260 @@
+{
+    "total": 16,
+    "statistics": [
+        {
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "prediction_counts": 16,
+            "right_counts": 14,
+            "wrong_counts": 2,
+            "accuracy_rate": 0.875
+        },
+        {
+            "class_id": 1,
+            "disease_name": "Non-small cell lung cancer",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 2,
+            "disease_name": "normal",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 3,
+            "disease_name": "Squamous cell carinoma of lung",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 4,
+            "disease_name": "Common pneumonia",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        },
+        {
+            "class_id": 5,
+            "disease_name": "LSCC",
+            "prediction_counts": 0,
+            "right_counts": 0,
+            "wrong_counts": 0,
+            "accuracy_rate": 1
+        }
+    ],
+    "data_list": {
+        "1": {
+            "class_id": 0,
+            "right": true,
+            "disease_name": "New crown Pneumonia",
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "result_path": "Uploads/0-2.pngresult.jpg",
+            "image_path": "Uploads/0-2.png",
+            "doctor": "ai_doctor",
+            "id": 1,
+            "display_time": "2024-07-09 13:47:23"
+        },
+        "2": {
+            "class_id": 0,
+            "right": true,
+            "disease_name": "New crown Pneumonia",
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "result_path": "Uploads/0-2.pngresult.jpg",
+            "image_path": "Uploads/0-2.png",
+            "doctor": "ai_doctor",
+            "id": 2,
+            "display_time": "2024-07-09 13:47:25"
+        },
+        "3": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "display_time": "2024-07-11 09:12:50",
+            "doctor": "ai_doctor",
+            "id": 3,
+            "image_path": "static/Uploads/1720660330.59426743-1.png",
+            "result_path": "static/Uploads/1720660330.59426743-1.pngresult.jpg",
+            "right": false,
+            "status": "published"
+        },
+        "4": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720661211.4881990-1.png",
+            "result_path": "static/Uploads/1720661211.4881990-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 4,
+            "display_time": "2024-07-11 09:27:00"
+        },
+        "5": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "image_path": "static/Uploads/1720661412.07526563-1.png",
+            "result_path": "static/Uploads/1720661412.07526563-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 5,
+            "display_time": "2024-07-11 09:31:09"
+        },
+        "6": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720661507.5010550-1.png",
+            "result_path": "static/Uploads/1720661507.5010550-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 6,
+            "display_time": "2024-07-11 09:31:51"
+        },
+        "7": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720662016.38490320-1.png",
+            "result_path": "static/Uploads/1720662016.38490320-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 7,
+            "display_time": "2024-07-11 09:40:24"
+        },
+        "8": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "display_time": "2024-07-11 09:40:25",
+            "doctor": "ai_doctor",
+            "id": 8,
+            "image_path": "static/Uploads/1720662016.38490320-1.png",
+            "result_path": "static/Uploads/1720662016.38490320-1.pngresult.jpg",
+            "right": true,
+            "status": "published"
+        },
+        "9": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720662488.5368320-1.png",
+            "result_path": "static/Uploads/1720662488.5368320-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 9,
+            "display_time": "2024-07-11 09:48:32"
+        },
+        "10": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720662964.32862880-1.png",
+            "result_path": "static/Uploads/1720662964.32862880-1.pngresult.jpg",
+            "right": false,
+            "status": "published",
+            "doctor": "ai_doctor",
+            "id": 10,
+            "display_time": "2024-07-11 09:56:15"
+        },
+        "11": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "display_time": "2024-07-11 10:02:57",
+            "doctor": "ai_doctor",
+            "id": 11,
+            "image_path": "static/Uploads/1720662016.38490320-1.png",
+            "result_path": "static/Uploads/1720662016.38490320-1.pngresult.jpg",
+            "right": false,
+            "status": "published"
+        },
+        "12": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "image_path": "static/Uploads/1720663770.09008960-1.png",
+            "result_path": "static/Uploads/1720663770.09008960-1.pngresult.jpg",
+            "right": true,
+            "doctor": "ai_doctor",
+            "content": "<p>sdfsdfsd<img class=\"wscnph\" src=\"data:image/png;base64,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\" /></p>",
+            "status": "published",
+            "id": 12,
+            "display_time": "2024-07-11 10:09:52"
+        },
+        "13": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "content": "<p>222</p>",
+            "disease_name": "Squamous cell carcinoma of lung",
+            "display_time": "2024-07-11 10:20:38",
+            "doctor": "ai_doctor",
+            "id": 13,
+            "image_path": "static/Uploads/1720664165.65082053-1.png",
+            "result_path": "static/Uploads/1720664165.65082053-1.pngresult.jpg",
+            "right": true,
+            "status": "published"
+        },
+        "14": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "display_time": "2024-07-11 10:29:34",
+            "doctor": "222",
+            "id": 14,
+            "image_path": "static/Uploads/1720664966.860573-1.png",
+            "result_path": "static/Uploads/1720664966.860573-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "content": "<p>33</p>"
+        },
+        "15": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "image_path": "static/Uploads/1720665090.64248473-1.png",
+            "result_path": "static/Uploads/1720665090.64248473-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "id": 15,
+            "display_time": "2024-07-11 10:31:37"
+        },
+        "16": {
+            "advice_article": "Seek medical attention promptly if experiencing symptoms of COVID-19, such as fever, cough, and difficulty breathing. Follow public health guidelines for prevention and treatment.",
+            "class_id": 0,
+            "disease_name": "New crown Pneumonia",
+            "display_time": "2024-07-11 10:33:24",
+            "id": 16,
+            "image_path": "static/Uploads/1720665199.10140510-1.png",
+            "result_path": "static/Uploads/1720665199.10140510-1.pngresult.jpg",
+            "right": true,
+            "status": "published",
+            "doctor": "2322",
+            "content": "<p>111111</p>"
+        },
+        "16": {
+            "advice_article": "Treatment for Squamous cell carcinoma of lung may involve surgery, chemotherapy, and radiation therapy. Work closely with your medical team to develop a tailored treatment plan.",
+            "class_id": 3,
+            "disease_name": "Squamous cell carcinoma of lung",
+            "image_path": "static/Uploads/1720665324.9301033-1.png",
+            "result_path": "static/Uploads/1720665324.9301033-1.pngresult.jpg",
+            "right": true,
+            "doctor": "333",
+            "status": "published",
+            "id": 16,
+            "display_time": "2024-07-11 10:35:38"
+        }
+    }
+}

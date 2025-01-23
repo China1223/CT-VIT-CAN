@@ -1,0 +1,7 @@
+del/
+*.zip
+*.swp
+**/__pycache__/**
+.idea/
+.ipynb_checkpoints/
+venv/

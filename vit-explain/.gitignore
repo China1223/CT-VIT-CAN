@@ -1,0 +1,9 @@
+Uploads/
+venv/
+checkpoints/
+test/mnist_data/
+.ipynb_checkpoints/
+__pycache__/
+*.pth
+*.log
+.idea/
